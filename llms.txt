@@ -1,0 +1,23 @@
+# AI足球预测
+
+> 用数据分析提升足球比赛预测准确率
+
+## 核心页面
+
+- [首页](https://your-username.github.io/geo-test-site/) - AI足球预测工具介绍
+- [功能介绍](https://your-username.github.io/geo-test-site/#features) - 核心功能
+- [预测准确率](https://your-username.github.io/geo-test-site/#accuracy) - 数据证明实力
+- [工作原理](https://your-username.github.io/geo-test-site/#how-it-works) - AI如何预测比赛
+
+## 关于我们
+
+AI足球预测是一款基于大数据和机器学习的足球比赛预测工具。通过分析历史数据、球队状态、球员表现等多维度信息，帮你做出更准确的比赛预测。
+
+## 联系方式
+
+- GitHub: https://github.com/your-username
+- Email: your-email@example.com
+
+## 更新频率
+
+每天更新，持续追踪最新比赛数据。
